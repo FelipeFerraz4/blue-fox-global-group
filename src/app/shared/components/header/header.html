@@ -21,18 +21,7 @@
 
     <!-- Language Selector & Mobile Toggle -->
     <div class="nav-actions">
-      <!-- Language Switcher Pill -->
-      <div class="lang-switch-container">
-        <button
-          class="lang-btn"
-          [class.active]="translationService.currentLang() === 'pt'"
-          (click)="translationService.setLanguage('pt')">PT</button>
-        <span class="lang-divider">|</span>
-        <button
-          class="lang-btn"
-          [class.active]="translationService.currentLang() === 'en'"
-          (click)="translationService.setLanguage('en')">EN</button>
-      </div>
+      <app-language-switcher />
 
       <!-- Mobile Menu Toggle Button -->
       <button class="mobile-menu-btn" (click)="toggleMobileMenu()" aria-label="Toggle Menu">

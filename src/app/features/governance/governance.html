@@ -2,7 +2,7 @@
   <div class="container">
     <!-- Page Hero -->
     <div class="page-hero">
-      <span class="section-badge">{{ translationService.currentLang() === 'pt' ? 'Sobre A Holding' : 'About The Holding' }}</span>
+      <span class="section-badge">{{ translationService.currentContent().ui.governance.badge }}</span>
       <h1 class="page-title">{{ translationService.currentContent().governance.title }}</h1>
       <p class="page-subtitle">{{ translationService.currentContent().governance.subtitle }}</p>
     </div>
@@ -61,7 +61,7 @@
     <!-- CTA -->
     <div class="section-cta">
       <a routerLink="/founder" class="btn btn-primary">
-        {{ translationService.currentLang() === 'pt' ? 'Conhecer o Fundador' : 'Meet the Founder' }}
+        {{ translationService.currentContent().ui.governance.meetFounder }}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
     </div>

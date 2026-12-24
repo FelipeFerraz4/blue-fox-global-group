@@ -2,7 +2,7 @@
   <div class="container">
     <!-- Header -->
     <div class="page-hero">
-      <span class="section-badge">{{ translationService.currentLang() === 'pt' ? 'Notícias' : 'News' }}</span>
+      <span class="section-badge">{{ translationService.currentContent().ui.news.badge }}</span>
       <h1 class="page-title">{{ translationService.currentContent().news.title }}</h1>
       <p class="page-subtitle">{{ translationService.currentContent().news.subtitle }}</p>
     </div>

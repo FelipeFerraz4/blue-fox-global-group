@@ -1,149 +1,1500 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- Home -->
-  <url>
-    <loc>https://bluefoxglobalgroup.com/pt</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt" />
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
   </url>
-
-  <!-- About / Governance -->
   <url>
-    <loc>https://bluefoxglobalgroup.com/pt/about</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/about" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/about" />
+    <loc>https://bluefoxglobalgroup.com/pt</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/about</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/about" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/about" />
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
   </url>
-
-  <!-- Portfolio -->
   <url>
-    <loc>https://bluefoxglobalgroup.com/pt/portfolio</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/portfolio" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/portfolio" />
-    <changefreq>weekly</changefreq>
+    <loc>https://bluefoxglobalgroup.com/pt/about</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/about" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/about" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/about" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/about" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/about" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/portfolio</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/portfolio" />
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
   </url>
-
-  <!-- Founder -->
   <url>
-    <loc>https://bluefoxglobalgroup.com/pt/founder</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/founder" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <loc>https://bluefoxglobalgroup.com/pt/portfolio</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/portfolio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/portfolio" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/portfolio" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/portfolio" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/portfolio" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/portfolio" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/portfolio" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/portfolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/portfolio" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/founder</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/founder" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/founder" />
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
   </url>
-
-  <!-- News -->
   <url>
-    <loc>https://bluefoxglobalgroup.com/pt/news</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/news" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/news" />
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://bluefoxglobalgroup.com/pt/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/founder</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/founder" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/founder" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/founder" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/founder" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/founder" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/founder" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/founder" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/founder" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/founder" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/founder" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/founder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/founder" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/news</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/news" />
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/news" />
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
   </url>
-
-  <!-- Contact -->
   <url>
-    <loc>https://bluefoxglobalgroup.com/pt/contact</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/contact" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <loc>https://bluefoxglobalgroup.com/pt/news</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/news</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/news" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/news" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/news" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/news" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/news" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/news" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/news" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/news" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/news" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/news" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/news" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/news" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/contact</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/contact" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/contact" />
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Privacy Policy -->
-  <url>
-    <loc>https://bluefoxglobalgroup.com/pt/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/privacy" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/privacy" />
     <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/pt/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/contact" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/contact" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/contact" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/contact" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/contact" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/contact" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/contact" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/contact" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/privacy</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/privacy" />
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
   </url>
-
-  <!-- Terms of Service -->
   <url>
-    <loc>https://bluefoxglobalgroup.com/pt/terms</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/terms" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/terms" />
-    <changefreq>monthly</changefreq>
+    <loc>https://bluefoxglobalgroup.com/pt/privacy</loc>
+    <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/privacy" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/privacy" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/privacy" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/privacy" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/privacy" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/privacy" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/privacy" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/privacy" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/privacy" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/privacy" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/privacy" />
   </url>
   <url>
     <loc>https://bluefoxglobalgroup.com/en/terms</loc>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://bluefoxglobalgroup.com/pt/terms" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/pt/terms" />
-    <changefreq>monthly</changefreq>
+    <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
   </url>
-
+  <url>
+    <loc>https://bluefoxglobalgroup.com/pt/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/es/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/de/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/it/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/fr/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ja/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ko/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/zh/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/ar/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
+  <url>
+    <loc>https://bluefoxglobalgroup.com/he/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bluefoxglobalgroup.com/en/terms" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://bluefoxglobalgroup.com/pt/terms" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://bluefoxglobalgroup.com/es/terms" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluefoxglobalgroup.com/de/terms" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://bluefoxglobalgroup.com/it/terms" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://bluefoxglobalgroup.com/fr/terms" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://bluefoxglobalgroup.com/ja/terms" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://bluefoxglobalgroup.com/ko/terms" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://bluefoxglobalgroup.com/zh/terms" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://bluefoxglobalgroup.com/ar/terms" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://bluefoxglobalgroup.com/he/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bluefoxglobalgroup.com/en/terms" />
+  </url>
 </urlset>

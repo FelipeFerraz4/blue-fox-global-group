@@ -10,9 +10,7 @@
         </span>
       </div>
       <p class="footer-desc">
-        {{ translationService.currentLang() === 'pt'
-          ? 'Construindo o futuro, um projeto de cada vez. Tecnologia, conteúdo digital e inovação.'
-          : 'Building the future, one project at a time. Technology, digital content, and innovation.' }}
+        {{ translationService.currentContent().ui.footer.tagline }}
       </p>
       <div class="social-links">
         <a href="https://www.linkedin.com/in/felipeferraz4/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
@@ -27,7 +25,7 @@
     <!-- Quick Links / Column 2 -->
     <div class="footer-column">
       <h3 class="footer-title">
-        {{ translationService.currentLang() === 'pt' ? 'Navegação' : 'Navigation' }}
+        {{ translationService.currentContent().ui.footer.navigation }}
       </h3>
       <ul class="footer-links">
         <li><a [routerLink]="['/', translationService.currentLang()]">{{ translationService.currentContent().nav.home }}</a></li>
@@ -42,7 +40,7 @@
     <!-- Projects / Column 3 -->
     <div class="footer-column">
       <h3 class="footer-title">
-        {{ translationService.currentLang() === 'pt' ? 'Projetos' : 'Projects' }}
+        {{ translationService.currentContent().ui.footer.projects }}
       </h3>
       <ul class="footer-links">
         <li><a href="https://bluefoxaquarismo.space/" target="_blank" rel="noopener noreferrer">Blue Fox Aquarismo</a></li>
@@ -71,11 +69,11 @@
   <!-- Bottom Bar -->
   <div class="footer-bottom">
     <div class="footer-bottom-container container">
-      <p>&copy; {{ currentYear }} Blue Fox Global Group. {{ translationService.currentLang() === 'pt' ? 'Todos os direitos reservados.' : 'All rights reserved.' }}</p>
+      <p>&copy; {{ currentYear }} Blue Fox Global Group. {{ translationService.currentContent().ui.footer.allRightsReserved }}</p>
       <div class="footer-bottom-links">
-        <a [routerLink]="['/', translationService.currentLang(), 'privacy']">{{ translationService.currentLang() === 'pt' ? 'Políticas de Privacidade' : 'Privacy Policy' }}</a>
+        <a [routerLink]="['/', translationService.currentLang(), 'privacy']">{{ translationService.currentContent().ui.footer.privacyPolicy }}</a>
         <span class="dot">&bull;</span>
-        <a [routerLink]="['/', translationService.currentLang(), 'terms']">{{ translationService.currentLang() === 'pt' ? 'Termos de Uso' : 'Terms of Use' }}</a>
+        <a [routerLink]="['/', translationService.currentLang(), 'terms']">{{ translationService.currentContent().ui.footer.termsOfUse }}</a>
       </div>
     </div>
   </div>

@@ -25,7 +25,7 @@
         <span class="effective-date">{{ translationService.currentContent().terms.effectiveDate }}</span>
         <div class="legal-links">
           <a [routerLink]="['/', translationService.currentLang(), 'privacy']" class="legal-link-btn">
-            {{ translationService.currentLang() === 'pt' ? 'Ver Política de Privacidade' : 'View Privacy Policy' }} &rarr;
+            {{ translationService.currentContent().ui.terms.viewPrivacy }} &rarr;
           </a>
           <a [routerLink]="['/', translationService.currentLang()]" class="legal-link-btn back-btn">
             &larr; {{ translationService.currentContent().terms.backHome }}

@@ -2,7 +2,7 @@
   <div class="container">
     <!-- Hero -->
     <div class="page-hero">
-      <span class="section-badge">{{ translationService.currentLang() === 'pt' ? 'Portfólio' : 'Portfolio' }}</span>
+      <span class="section-badge">{{ translationService.currentContent().ui.portfolio.badge }}</span>
       <h1 class="page-title">{{ translationService.currentContent().portfolio.title }}</h1>
       <p class="page-subtitle">{{ translationService.currentContent().portfolio.subtitle }}</p>
     </div>
@@ -64,7 +64,7 @@
           <div class="company-footer">
             @if (company.status === 'active' && company.website !== '#') {
               <a [href]="company.website" target="_blank" rel="noopener noreferrer" class="btn-text company-link">
-                {{ translationService.currentLang() === 'pt' ? 'Visitar Website' : 'Visit Website' }}
+                {{ translationService.currentContent().ui.portfolio.visitWebsite }}
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
               </a>
             } @else {

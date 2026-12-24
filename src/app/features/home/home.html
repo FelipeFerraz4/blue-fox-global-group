@@ -65,7 +65,7 @@
 
     <div class="section-cta">
       <a routerLink="/about" class="section-link">
-        {{ translationService.currentLang() === 'pt' ? 'Conhecer o Fundador' : 'Meet the Founder' }}
+        {{ translationService.currentContent().ui.home.meetFounder }}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
     </div>
@@ -76,7 +76,7 @@
 <section id="portfolio-preview" class="portfolio-preview-section">
   <div class="container">
     <div class="section-header">
-      <span class="section-badge">{{ translationService.currentLang() === 'pt' ? 'Portfólio' : 'Portfolio' }}</span>
+      <span class="section-badge">{{ translationService.currentContent().ui.home.portfolioBadge }}</span>
       <h2 class="section-title">{{ translationService.currentContent().portfolio.title }}</h2>
       <p class="section-subtitle">{{ translationService.currentContent().portfolio.subtitle }}</p>
     </div>
@@ -95,7 +95,7 @@
           <p class="preview-card-desc">{{ company.description }}</p>
           @if (company.status === 'active' && company.website !== '#') {
             <a [href]="company.website" target="_blank" rel="noopener noreferrer" class="btn-text preview-card-link">
-              {{ translationService.currentLang() === 'pt' ? 'Visitar' : 'Visit' }}
+              {{ translationService.currentContent().ui.home.visit }}
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
             </a>
           }
@@ -105,7 +105,7 @@
 
     <div class="section-cta">
       <a routerLink="/portfolio" class="section-link">
-        {{ translationService.currentLang() === 'pt' ? 'Ver todos os projetos' : 'View all projects' }}
+        {{ translationService.currentContent().ui.home.viewAllProjects }}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
     </div>
@@ -116,7 +116,7 @@
 <section id="news-preview" class="news-preview-section">
   <div class="container">
     <div class="section-header">
-      <span class="section-badge">{{ translationService.currentLang() === 'pt' ? 'Notícias' : 'News' }}</span>
+      <span class="section-badge">{{ translationService.currentContent().ui.home.newsBadge }}</span>
       <h2 class="section-title">{{ translationService.currentContent().news.title }}</h2>
     </div>
 
@@ -135,7 +135,7 @@
 
     <div class="section-cta">
       <a routerLink="/news" class="section-link">
-        {{ translationService.currentLang() === 'pt' ? 'Ver todas as notícias' : 'View all news' }}
+        {{ translationService.currentContent().ui.home.viewAllNews }}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
     </div>

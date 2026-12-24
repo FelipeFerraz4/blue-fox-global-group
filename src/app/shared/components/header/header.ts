@@ -2,11 +2,12 @@ import { Component, inject, PLATFORM_ID, OnInit, HostListener } from '@angular/c
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { TranslationService } from '../../../core/services/translation.service';
+import { LanguageSwitcher } from '../language-switcher/language-switcher';
 
 @Component({
   selector: 'app-header',
   standalone: true,
-  imports: [CommonModule, RouterLink, RouterLinkActive],
+  imports: [CommonModule, RouterLink, RouterLinkActive, LanguageSwitcher],
   templateUrl: './header.html',
   styleUrl: './header.css'
 })
