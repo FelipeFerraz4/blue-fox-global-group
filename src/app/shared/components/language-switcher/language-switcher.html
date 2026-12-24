@@ -31,7 +31,6 @@
             [routerLink]="hrefFor(l.code)"
             [attr.hreflang]="l.htmlLang"
             [attr.lang]="l.htmlLang"
-            [attr.dir]="l.dir"
             [attr.aria-current]="translationService.currentLang() === l.code ? 'true' : null"
             (click)="select(l.code)"
           >
